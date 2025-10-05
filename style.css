@@ -1,0 +1,210 @@
+:root {
+    --primary-color: #00796B; /* Teal/Green for health */
+    --secondary-color: #4CAF50; /* Brighter Green */
+    --accent-color: #FFC107; /* Yellow/Gold for stars/highlights */
+    --text-color: #333;
+    --background-color: #F4F6F8;
+    --card-background: #FFFFFF;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    padding: 0; /* Adjust padding handling */
+}
+
+main {
+    padding: 10px;
+}
+
+header {
+    text-align: center;
+    padding: 20px 10px;
+    background-color: var(--card-background);
+    border-bottom: 3px solid var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: var(--primary-color);
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: var(--secondary-color);
+    font-size: 1.5em;
+    margin: 30px 0 15px;
+    text-align: center;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.ebook-mockup {
+    width: 60%;
+    max-width: 250px;
+    box-shadow: var(--shadow);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.ebook-mockup img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.price-box {
+    text-align: center;
+    background-color: var(--card-background);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 300px;
+}
+
+.price {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.price span {
+    font-size: 0.5em;
+    vertical-align: super;
+}
+
+.cta-button {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 15px;
+    background-color: var(--secondary-color);
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 50px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover, .cta-button:active {
+    background-color: #388E3C; /* Darker green on hover/active */
+}
+
+/* Benefits Section */
+.benefits-section {
+    padding: 20px 10px;
+    background-color: var(--card-background);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.benefits-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.benefits-section li {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.benefits-section li:last-child {
+    border-bottom: none;
+}
+
+/* Testimonials */
+.testimonials-section {
+    padding: 10px 0;
+}
+
+.testimonial-card {
+    background-color: var(--card-background);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    margin-bottom: 15px;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.review-header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.reviewer-info strong {
+    display: block;
+    font-weight: bold;
+}
+
+.stars {
+    color: var(--accent-color);
+    font-size: 1.1em;
+}
+
+.review-text {
+    font-style: italic;
+    font-size: 0.95em;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 0.8em;
+    color: #777;
+    margin-top: 20px;
+}
+
+/* Utility classes for icons (simulating Font Awesome/material icons with Unicode) */
+.icon {
+    font-style: normal;
+    font-weight: normal;
+    text-decoration: inherit;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+}
+/* Unicode icons for stars and checkmarks */
+.star-icon::before { content: "★"; }
+.check-icon {
+    color: var(--secondary-color);
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+.check-icon::before { content: "✓"; }
+
